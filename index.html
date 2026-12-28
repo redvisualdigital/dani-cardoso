@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#35142B">
 <meta property="og:title" content="Dani Cardoso">
 <meta property="og:description" content="Alongamento de unhas, banho de gel e esmaltação em gel. Conheça as técnicas, os valores e agende pelo WhatsApp.">
-<meta property="og:image" content="https://redvisualdigital.github.io/dani-cardoso/og.jpg?v=2">
+<meta property="og:image" content="https://redvisualdigital.github.io/dani-cardoso/og.jpg?v=3">
 <meta property="og:url" content="https://redvisualdigital.github.io/dani-cardoso/">
 <link rel="icon" href="img/icone.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -46,7 +46,6 @@ nav .so-pc{display:none}
 
 .capa{display:grid}
 .capa figure{height:min(47svh,430px)}
-.capa figure img{object-position:50% 62%}
 .capa div{padding:30px var(--g) 46px}
 .capa h1{font-size:clamp(4rem,19.5vw,6rem);line-height:.9;margin-left:-.04em}
 .capa p{margin:22px 0 28px;max-width:34ch}
@@ -84,16 +83,17 @@ dd{font:400 1.6rem/1 "Bodoni Moda",Didot,Georgia,serif;white-space:nowrap}
 #mais div{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:15px 0;border-bottom:1px solid var(--linha)}
 .pr{font:400 1.6rem/1 "Bodoni Moda",Didot,Georgia,serif;white-space:nowrap}
 
-.dani{display:grid}
+.dani{display:grid;background:var(--claro)}
 .dani figure{aspect-ratio:1/1.12}
 .dani figure img{object-position:50% 12%}
-.dani div{padding:52px var(--g) 72px;align-self:center}
+.dani>div{padding:52px var(--g) 72px;align-self:center}
 .dani p{margin:22px 0 0;max-width:46ch;color:var(--suave)}
-.dani .bt{margin-top:32px}
+.acoes{display:flex;flex-wrap:wrap;gap:12px 30px;align-items:center;margin-top:32px}
 
 footer{padding:52px var(--g) 56px;display:grid;gap:28px;justify-items:start}
 footer img{height:58px;width:auto}
-footer a{display:inline-block;padding:10px 0;text-underline-offset:6px;text-decoration-thickness:1px}
+.fim{display:grid;gap:28px;justify-items:start;width:100%;padding-bottom:48px;margin-bottom:12px;border-bottom:1px solid #6B4A60}
+footer>a{display:inline-block;padding:10px 0;text-underline-offset:6px;text-decoration-thickness:1px}
 
 @media(min-width:820px){
  header{height:76px}header img{height:38px}nav .so-pc{display:block}
@@ -112,7 +112,8 @@ footer a{display:inline-block;padding:10px 0;text-underline-offset:6px;text-deco
  .natural{grid-template-columns:1fr 1fr;gap:8vw}
  .dani{grid-template-columns:1fr 1.15fr}
  .dani figure{aspect-ratio:auto;height:min(54vw,760px)}
- .dani div{padding-left:7vw}
+ .dani>div{padding-left:7vw}
+ .fim{grid-column:1/-1;grid-template-columns:1fr auto;align-items:center}
  footer{grid-template-columns:auto 1fr auto;align-items:center;gap:40px}
 }
 [hidden]{display:none!important}
@@ -123,8 +124,13 @@ footer a{display:inline-block;padding:10px 0;text-underline-offset:6px;text-deco
 <header class="vinho"><a href="#topo" aria-label="Dani Cardoso, início"><img src="img/simbolo-claro.svg" alt=""></a><nav><a class="so-pc" href="#alongamento">Alongamento</a><a class="so-pc" href="#naturais">Unhas naturais</a><a data-wa="" href="#">Agendar</a></nav></header>
 <main id="topo">
 <section class="capa vinho">
-  <figure><img src="img/quadrada.jpg" alt="Alongamento quadrado com francesinha branca e brilho"></figure>
+  <figure><img src="img/capa.jpg" alt="Alongamento quadrado com francesinha branca e brilho"></figure>
   <div><h1>Dani Cardoso</h1><p>Alongamento de unhas, banho de gel e esmaltação em gel, com atendimento em horário marcado.</p><a class="bt" data-wa="" href="#">Agendar pelo WhatsApp</a></div>
+</section>
+
+<section class="dani" id="dani">
+  <figure><img src="img/dani.jpg" alt="Dani Cardoso"></figure>
+  <div><h2>Olá, eu&nbsp;sou&nbsp;a&nbsp;Dani</h2><p>Trabalho com alongamento de unhas, banho de gel e esmaltação em gel. Antes de cada atendimento, gosto de conversar para entender o que você procura e indicar a técnica mais adequada para as suas unhas.</p><p>Conheça os serviços e, quando quiser agendar ou tirar uma dúvida, me chame no WhatsApp.</p><div class="acoes"><a class="bt" href="#alongamento">Conhecer os serviços</a><a class="lk" data-wa="?" href="#">Chamar no WhatsApp</a></div></div>
 </section>
 
 <section class="sec" id="alongamento">
@@ -149,17 +155,13 @@ footer a{display:inline-block;padding:10px 0;text-underline-offset:6px;text-deco
   <div class="abre"><h2>Cuidado para as unhas naturais</h2><p>Para quem prefere manter o próprio comprimento, com brilho e acabamento em gel.</p></div>
   <div class="natural">
     <article class="tec" data-s="s-banho"><figure><img src="img/banho.jpg" alt="Banho de gel em unhas naturais" style="object-position:40% 92%"></figure><h3>Banho de gel</h3><p>Uma camada de gel cobre a unha natural, sem alongar, e dá mais resistência para o dia a dia. Inclui cuticulagem e esmaltação.</p><dl><div><dt>Valor</dt><dd data-p="s-banho">R$ 120</dd></div></dl><a class="lk" data-wa="o banho de gel" href="#">Agendar banho de gel</a></article>
-    <article class="tec" data-s="s-esm"><figure><img src="img/esmaltacao.jpg" alt="Esmaltação em gel com brilho" style="object-position:80% 42%"></figure><h3>Esmaltação em gel</h3><p>Esmalte em gel aplicado sobre a unha natural e seco em cabine. Você sai com a esmaltação seca, de brilho intenso e longa duração.</p><dl><div><dt>Valor</dt><dd data-p="s-esm">R$ 60</dd></div></dl><a class="lk" data-wa="a esmaltação em gel" href="#">Agendar esmaltação em gel</a></article>
+    <article class="tec" data-s="s-esm"><figure><img src="img/esmaltacao.jpg" alt="Esmaltação em gel com brilho" style="object-position:80% 42%"></figure><h3>Esmaltação em gel</h3><p>Esmalte em gel aplicado sobre a unha natural e seco em cabine. Você sai com a esmaltação seca, de brilho intenso e longa duração.</p><dl><div><dt>Valor</dt><dd data-p="s-esm">R$ 100</dd></div></dl><a class="lk" data-wa="a esmaltação em gel" href="#">Agendar esmaltação em gel</a></article>
   </div>
   <div id="mais"></div>
 </section>
 
-<section class="dani">
-  <figure><img src="img/dani.jpg" alt="Dani Cardoso"></figure>
-  <div><h2>Uma conversa antes do horário</h2><p>Cada atendimento começa pelo WhatsApp. A Dani quer saber o que você procura e se já usou alongamento, esclarece suas dúvidas e indica a técnica mais adequada para as suas unhas.</p><p>Depois disso, vocês combinam o melhor horário.</p><a class="bt" data-wa="?" href="#">Conversar com a Dani</a></div>
-</section>
 </main>
-<footer class="vinho"><img src="img/simbolo-claro.svg" alt="Dani Cardoso"><p>Alongamento de unhas, banho de gel e esmaltação em gel</p><a data-wa="" href="#">WhatsApp (37) 99959-5811</a></footer>
+<footer class="vinho"><div class="fim"><h2>Agende o seu horário</h2><a class="bt" data-wa="" href="#">Chamar no WhatsApp</a></div><img src="img/simbolo-claro.svg" alt="Dani Cardoso"><p>Alongamento de unhas, banho de gel e esmaltação em gel</p><a data-wa="" href="#">WhatsApp (37) 99959-5811</a></footer>
 <script>
 /* Todo botão abre o WhatsApp da Dani: é ela quem combina o horário. */
 document.querySelectorAll('[data-wa]').forEach(function(a){var s=a.dataset.wa;
